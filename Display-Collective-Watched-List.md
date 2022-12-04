@@ -1,4 +1,4 @@
-# Task 5: Allow Users to see the movies that they have enjoyed/suffered through together
+# Task 6: Allow Users to see the movies that they have enjoyed/suffered through together
 
 The Infrastructure Code: 
 

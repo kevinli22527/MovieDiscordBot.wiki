@@ -1,4 +1,4 @@
-# Task 6: Allows the Bot to inform users whose turn it is when asked
+# Task 5: Allows the Bot to inform users whose turn it is when asked
 
 Can't remember who gets to pick the next movie? NextPick will let you know!
 

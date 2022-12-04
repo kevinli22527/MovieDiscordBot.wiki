@@ -2,7 +2,7 @@
 
 For this task, it was necessary to create _**2 functions**_: one to link the backend to database and one to link the frontend to backend. 
 
-The infrastucture code: 
+### The Infrastucture Code: 
 
     # adds the movie name to a user's watch list; user identified by the user id
     def addToWatchList(discord_id, movie_name): 
@@ -18,7 +18,7 @@ The infrastucture code:
         users.replace_one({"discord_id": discord_id}, user_document)
         return
 
-The backend code:
+### The Backend Code:
 
     # command to add a movie to a user's watch list, stored in MongoDB
     # *addMovie <movieTitle>

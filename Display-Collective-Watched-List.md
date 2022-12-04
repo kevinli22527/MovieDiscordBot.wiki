@@ -1,6 +1,6 @@
 # Task 6: Allow Users to see the movies that they have enjoyed/suffered through together
 
-The Infrastructure Code: 
+### The Infrastructure Code: 
 
     # this method returns the collective watched list, as a list of dictionaries
     def displayWatchedMovies():
@@ -13,7 +13,7 @@ The Infrastructure Code:
         watched_list = watched_movies_document["watched_list"]
         return watched_list
 
-The Backend Code:
+### The Backend Code:
 
     # command to display the watched list
     # *watchedList

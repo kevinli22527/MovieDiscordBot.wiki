@@ -2,7 +2,7 @@
 
 Do you ever want to watch a movie one day and not the next? This function allows a user to remove an accidentally added movie from their watch list.
 
-The Infrastructure Code:
+### The Infrastructure Code:
 
     # this method removes a movie from inside a user's watch list
     def removeFromUserWatchList(discord_id, movie_name):
@@ -19,7 +19,7 @@ The Infrastructure Code:
         users.replace_one({"discord_id": discord_id}, user_document)
         return
 
-The Backend Code:
+### The Backend Code:
 
     # command to remove a movie from a user's watch list, stored in MongoDB
     # *removeMovie <movieTitle>

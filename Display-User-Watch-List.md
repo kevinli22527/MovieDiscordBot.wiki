@@ -2,7 +2,7 @@
 
 For this task, It was necessary to pull the watchlist out of the user dictionary and format it to make it easier to read.
 
-The Infrastructure Code:
+### The Infrastructure Code:
 
     # this method returns all of the movies inside a user's watch list
     def getUserWatchList(discord_id):
@@ -15,7 +15,7 @@ The Infrastructure Code:
         watch_list = user_document["watch_list"]
         return watch_list
 
-The Backend Code:
+### The Backend Code:
 
     # command to display a user's watch list
     # *watchList

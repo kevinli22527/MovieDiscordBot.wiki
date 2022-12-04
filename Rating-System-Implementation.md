@@ -1,0 +1,1 @@
+# This page documents how the rating system is implemented

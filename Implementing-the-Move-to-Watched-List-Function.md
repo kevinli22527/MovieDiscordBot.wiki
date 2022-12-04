@@ -1,4 +1,4 @@
-# Task 5: Has a movie been watched? Time to take it off your watch list, add it to the collective watched list, and give your friend a turn to pick!
+# Task 6: Has a movie been watched? Time to take it off your watch list, add it to the collective watched list, and give your friend a turn to pick!
 
 ### The Infrastructure Code (5 functions):
 1. _**getWhoseTurn()**_ - this method determines which user is next in the round robin selection, returns the user document as a Python dictionary

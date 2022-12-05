@@ -15,3 +15,4 @@ _**Preface.**_ Introduction to the Project
 10. Display User Stats
 11. Randomly Pick Movie off of User Watch List
 12. Handling Invalid Commands
+13. Clears User Watch List

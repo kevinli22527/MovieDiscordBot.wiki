@@ -1,6 +1,8 @@
+# Stretch Goal 2
+
 Next Pick offers the functionality to search for and display related movies using a movie title. The command takes as input a movie title, and finds the top related movies to it. This is done through interfacing with the TMDB API. The command structure is *related <movie title>.
 
-### Infrastructure Code
+### The Infrastructure Code:
 ```
 # gets recommendations based on previously watched movie
 def get_recommendations(movie_title):
@@ -18,7 +20,7 @@ def get_recommendations(movie_title):
     return result_list
 ```
 
-### Backend Code
+### The Backend Code:
 ```
 # command to search for related movies using a movie title
 # *related <movieTitle>

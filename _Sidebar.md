@@ -1,6 +1,8 @@
-### Table of Contents
+## Table of Contents
 
 _**Preface.**_ Introduction to the Project
+
+### Task List
 1. Create the Database Structure
 2. Add to User Watch List
 3. Allow User to See their Watch List

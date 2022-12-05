@@ -1,0 +1,2 @@
+# Stretch Goal 3
+The bot was successfully hosted on the AWS cloud using an EC2 compute instance running with AMD processors. The instance was spun up (turned on) and a remote desktop protocol was used to gain access to the instance and copy the source code onto it. Then, python was installed on the EC2 instance and run through the command line to bring the bot alive.

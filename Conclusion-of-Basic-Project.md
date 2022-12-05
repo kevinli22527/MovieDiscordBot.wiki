@@ -15,9 +15,10 @@ We have completed the initial design requirements for the NextPick Bot. Users ca
 10. Environment Variables
  
 ### Things We're in the Process of Learning:
-1. Cloud Computing
-2. How to Access the Genres and Similar Movies
-3. Software Scalability
+1. How to Access the Genres
+2. How to Find Similar Movies
+3. Cloud Computing
+4. Software Scalability
 
 ### Continuing the Project to Reach the Stretch Goals:
 1. Running the Bot in AWS

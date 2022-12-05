@@ -1,0 +1,1 @@
+Next Pick offers the functionality to search for and display related movies using a movie title. The command takes as input a movie title, and finds the top related movies to it. This is done through interfacing with the TMDB API. The command structure is *related <movie title>.

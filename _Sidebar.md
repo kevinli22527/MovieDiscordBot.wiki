@@ -19,4 +19,7 @@ _**Preface.**_ Introduction to the Project
 
 _**Conclusion of Basic Project**_ 
 
-On To Stretch Goals
+### Stretch Goals
+1. Look up Potential Movies by Genre
+2. Look up Similar Movies based on favorites
+3. Move to AWS

@@ -16,3 +16,7 @@ _**Preface.**_ Introduction to the Project
 11. Randomly Pick Movie off of User Watch List
 12. Handling Invalid Commands
 13. Clears User Watch List
+
+_**Conclusion of Basic Project**_ 
+
+On To Stretch Goals

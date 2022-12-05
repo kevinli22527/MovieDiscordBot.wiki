@@ -10,3 +10,5 @@ _**Preface.**_ Introduction to the Project
 7. Allow Users to view the Collective Watch List
 8. Allow User to yield a turn
 9. Allow Users to rate movies on the Watched List
+10. Display User Stats
+11. Randomly Pick Movie off of User Watch List

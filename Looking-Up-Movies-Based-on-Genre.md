@@ -4,7 +4,32 @@ Searching by Genre allows Users to see new and popular movies in the different c
 
 ### The Infrastructure Code:
 
-None needed since it doesn't access the MongoDB database
+```
+# this method gets the english named genres of a movie specified by movie id, returns a list of strings
+def getGenres(movie_name):
+    search_results = movie.search(movie_name)
+    if (len(search_results) == 0):
+        return None
+    else:
+        first_result = search_results[0]
+        genre_ids = first_result.genre_ids
+
+        # map genre_ids to a list of string genres
+        genres = []
+        for genre_id in genre_ids:
+            genres.append(ID_TO_GENRE[genre_id])
+        return genres
+
+
+# this method searches movies by genre names, refer to documentation for a list of valid genre names
+def searchMoviesByGenre(genre_name):
+    genre_id = GENRE_TO_ID[genre_name.lower()]
+    search_results = discover.discover_movies({'with_genres': genre_id})
+    result_list = []
+    for result in search_results:
+        result_list.append(result.title)
+    return result_list
+```
 
 ### The Backend Code:
 
